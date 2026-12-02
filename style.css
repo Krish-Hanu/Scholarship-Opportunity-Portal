@@ -1,0 +1,287 @@
+
+/* =========================================
+   SCHOLARSHIP OPPORTUNITY PORTAL
+   Module 3: Responsive Design Using CSS
+   ========================================= */
+
+/* 1. Universal Selector */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* 2. Body Background, Typography */
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f8f5;
+    color: #263238;
+    line-height: 1.7;
+    padding: 20px;
+}
+
+/* 3. Header Styling */
+header {
+    background-color: #064e3b;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 34px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+}
+
+header img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+header p {
+    font-size: 17px;
+    color: #d1fae5;
+}
+
+/* 4. Navigation Menu */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 9px 14px;
+    border-radius: 6px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    background-color: #10b981;
+    color: #052e16;
+}
+
+/* 5. Main Content Layout */
+main {
+    max-width: 1100px;
+    margin: 0 auto;
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+}
+
+/* 6. Heading Typography */
+h2 {
+    color: #065f46;
+    font-size: 26px;
+    margin-top: 25px;
+    margin-bottom: 15px;
+    border-left: 5px solid #10b981;
+    padding-left: 12px;
+}
+
+h3 {
+    color: #047857;
+    font-size: 20px;
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+
+/* 7. Paragraph Styling */
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+    font-size: 16px;
+}
+
+/* 8. Image Styling */
+img {
+    max-width: 100%;
+    height: auto;
+    object-fit: cover;
+    border-radius: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+/* 9. Link Styling */
+a {
+    color: #047857;
+    font-weight: 600;
+}
+
+main a:hover {
+    color: #059669;
+}
+
+/* 10. List Styling */
+ul, ol {
+    margin: 15px 0 20px 30px;
+    padding-left: 15px;
+}
+
+li {
+    margin-bottom: 8px;
+    padding-left: 5px;
+}
+
+ul li::marker {
+    color: #059669;
+}
+
+/* 11. Horizontal Line */
+hr {
+    border: none;
+    height: 2px;
+    background-color: #d1fae5;
+    margin: 25px 0;
+}
+
+/* 12. CSS Classes */
+.highlight {
+    background-color: #fef3c7;
+    padding: 10px;
+}
+
+.important {
+    color: #dc2626;
+    font-weight: bold;
+}
+
+/* 13. CSS Box Model */
+main {
+    border: 1px solid #e2e8f0;
+}
+
+/* 14. FAQ Section */
+#ask {
+    max-width: 1100px;
+    margin: 30px auto 15px;
+    background-color: #064e3b;
+    color: white;
+    padding: 20px;
+    border-radius: 10px;
+    border: none;
+}
+
+#ask ~ h3,
+#ask ~ p {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+#ask ~ h3 {
+    background-color: white;
+    color: #047857;
+    padding: 12px 15px;
+    border-left: 4px solid #10b981;
+    border-radius: 6px;
+    margin-top: 15px;
+}
+
+#ask ~ p {
+    background-color: white;
+    padding: 12px 15px;
+    border-radius: 6px;
+}
+
+/* 15. Footer Styling */
+footer {
+    text-align: center;
+    padding: 20px;
+    color: #475569;
+}
+
+/* 16. Responsive Design - Tablets */
+@media screen and (max-width: 768px) {
+
+    body {
+        padding: 12px;
+    }
+
+    header {
+        padding: 22px 12px;
+    }
+
+    header h1 {
+        font-size: 27px;
+    }
+
+    nav {
+        flex-direction: row;
+        gap: 5px;
+    }
+
+    nav a {
+        padding: 8px 10px;
+        font-size: 14px;
+    }
+
+    main {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 23px;
+    }
+}
+
+/* 17. Responsive Design - Mobile */
+@media screen and (max-width: 480px) {
+
+    body {
+        padding: 8px;
+    }
+
+    header h1 {
+        font-size: 23px;
+    }
+
+    header p {
+        font-size: 14px;
+    }
+
+    nav {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    nav a {
+        display: block;
+        text-align: center;
+        background-color: #065f46;
+    }
+
+    main {
+        padding: 15px;
+    }
+
+    h2 {
+        font-size: 20px;
+    }
+
+    h3 {
+        font-size: 18px;
+    }
+
+    p {
+        font-size: 14px;
+    }
+
+    ul, ol {
+        margin-left: 15px;
+    }
+}
